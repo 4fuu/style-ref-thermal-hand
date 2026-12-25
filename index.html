@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <title>Thermal Hand</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        background: #050307;
+        overflow: hidden;
+        touch-action: none;
+      }
+      canvas {
+        position: fixed;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        display: block;
+        cursor: default;
+      }
+      #hint {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: max(12px, env(safe-area-inset-bottom));
+        background: none;
+        border: 0;
+        cursor: pointer;
+        margin: 0;
+        padding: 0 16px;
+        text-align: center;
+        font: 12px/2 ui-sans-serif, system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+        color: #9b9b9b;
+        letter-spacing: 0.01em;
+        user-select: none;
+        transition: opacity 0.4s ease;
+      }
+      #hint b {
+        color: #d4d4d4;
+        font-weight: 600;
+      }
+      #hint.error {
+        color: #d08a6a;
+      }
+      #hint.error b {
+        color: #f2b89a;
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="stage" aria-label="Thermal hand effect"></canvas>
+    <button id="hint">Loading thermal hand…</button>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
