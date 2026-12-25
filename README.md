@@ -4,6 +4,8 @@
 
 A WebGL study of thermal gradients on black. Drag the hand and it folds into a floating orb. Move quickly to stretch the orb, then release to watch the fingers spring open.
 
+**[Try Thermal Hand](https://4fuu.github.io/style-ref-thermal-hand/)**
+
 <p align="center">
   <a href="examples/media/demo.mp4"><img src="examples/media/demo.gif" width="640" alt="A hand changes colour, contracts into an orb under the pointer and opens again on release"></a>
 </p>
